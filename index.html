@@ -143,3 +143,31 @@
 
     <h2>3. 資料保存與刪除方式</h2>
     <p>
+      所有創作、設定與本機錨點參照僅保存在您的裝置上，直到您自行刪除為止。您可隨時透過以下任一方式刪除本應用程式的資料：
+    </p>
+    <ul>
+      <li><strong>應用程式內刪除：</strong>透過選單清空目前場景或刪除已儲存的本地藍圖。</li>
+      <li><strong>Meta Quest 裝置端刪除：</strong>前往 Horizon OS「設定 > 儲存空間」，選擇 <strong>Colossino: Dominoes</strong> 並清除應用程式資料或解除安裝；亦可於「設定 > 環境設定」清除空間掃描資料。</li>
+      <li><strong>直接聯繫我們：</strong>若有任何隱私疑問或資料刪除需求，請來信 <a href="mailto:dedh121224@gmail.com">dedh121224@gmail.com</a>，我們將於 30 日內回覆處理。</li>
+    </ul>
+
+    <h2>4. 兒童隱私</h2>
+    <p>我們不會蓄意蒐集兒童或任何使用者的個人資訊。</p>
+
+    <h2>5. 政策修訂</h2>
+    <p>若未來版本新增連線功能（例如雲端藍圖分享或多人共玩），我們將於該功能發布前先行更新本隱私權政策與生效日期。</p>
+  </section>
+
+  <script>
+    function setLang(lang) {
+      var isZh = lang === 'zh';
+      document.getElementById('en').style.display = isZh ? 'none' : 'block';
+      document.getElementById('zh-tw').style.display = isZh ? 'block' : 'none';
+      document.getElementById('btn-en').classList.toggle('active', !isZh);
+      document.getElementById('btn-zh').classList.toggle('active', isZh);
+      document.documentElement.lang = isZh ? 'zh-Hant' : 'en';
+    }
+    setLang(location.hash === '#zh-tw' ? 'zh' : 'en');
+  </script>
+</body>
+</html>
